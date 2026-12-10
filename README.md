@@ -1,63 +1,26 @@
-# QA Engineer Portfolio - GitHub Pages
+# fernandomandrade.github.io
 
-This repository contains the code for my professional QA Engineer portfolio website, hosted on GitHub Pages.
+Personal page of Fernando Moura Andrade, Senior QA Engineer. Served by GitHub Pages from `main`.
 
-## Overview
+Static HTML and CSS, no build step and no dependencies other than Google Fonts.
 
-This portfolio showcases my experience, skills, and projects as a QA Engineer specializing in test automation and API testing.
+| File | What it is |
+|---|---|
+| `index.html` | The whole page: hero with career timeline, how I work, experience, toolkit, contact |
+| `styles.css` | All styling. Tokens at the top follow the fmoura.dev brand board |
+| `404.html` | Not-found page |
+| `favicon.svg`, `icon-*.png`, `apple-touch-icon.png` | The `fm` monogram |
+| `og.png` | 1200×630 link preview |
 
-## Features
+## Editing the career timeline
 
-- Responsive design that works on all devices
-- Accessible for screen readers and keyboard navigation
-- SEO optimized with proper meta tags
-- Modern, minimalist tech-focused design
-- Interactive UI elements with smooth animations
+The bars in the hero sit on a time axis from Oct 2018 to Dec 2026. Each `<li>` takes
+`--s` and `--e`, the start and end as a percentage of that span:
+`(year + month/12 − 2018.75) / 8.25 × 100`. When the axis needs to grow, widen the span
+and recompute the bars and the year ticks in `.axis`.
 
-## Technologies Used
+## Brand
 
-- HTML5
-- CSS3 (with CSS variables for theming)
-- JavaScript (vanilla)
-- Font Awesome for icons
-- Google Fonts
-
-## Sections
-
-- Hero section with introduction
-- About Me
-- Technical Skills
-- Professional Experience
-- Projects
-- Education & Certifications
-- Contact Information
-
-## Accessibility Features
-
-- Semantic HTML structure
-- ARIA labels for screen readers
-- Keyboard navigation support
-- Focus management for interactive elements
-- Sufficient color contrast
-
-## SEO Optimization
-
-- Meta tags for description and keywords
-- Semantic HTML structure
-- Optimized page load speed
-- Mobile-friendly design
-
-## Local Development
-
-To run this project locally:
-
-1. Clone the repository
-2. Open `index.html` in your browser
-
-## Deployment
-
-This site is automatically deployed to GitHub Pages when changes are pushed to the main branch.
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+Ink `#0C0F13`, Paper `#E8ECF1`, Fog `#98A2AE`, Line `#242A32`, Signal `#6AA6FF`
+(links, the current role), Pass `#3FB950` (only for "done/passed").
+IBM Plex Sans for text; JetBrains Mono only for dates.
